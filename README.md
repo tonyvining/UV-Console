@@ -16,12 +16,13 @@
 
 ### v0.8 · SPAD XIII
 
-| Feature | Status | What you'll be able to do |
+| Feature | Status | What’s involved |
 | --- | --- | --- |
 | Full radio setup | 🟠 In development | Walk through the menus in the same order you see on your UV-50PRO or UV-PRO, including Signaling, Radio Settings, General Settings, Sync, Status and Pairing. |
 | Radio backup and restore | 🟠 In development | Save all channel banks and menu settings to one file. Preview what will change, keep a copy of your current setup and verify the restore by reading the radio back. |
+| iPhone audio and push-to-talk | 🔍 Investigating | I’m comparing direct Bluetooth with a Mac relay over home Wi-Fi. I’d test receive audio first, without opening a public port. |
 
-**🟡 Planned · 🟠 In development · 🟢 Completed**
+**🔍 Investigating · 🟡 Planned · 🟠 In development · 🟢 Completed**
 
 My goal is simple. You should be able to try a new setup and get back to the one that worked. I'll check what each radio lets the app read and write over Bluetooth and flag anything you still need to set on the radio.
 
