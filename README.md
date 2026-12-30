@@ -14,23 +14,30 @@
 
 ## 🐯 Coming Attractions
 
-### v0.8 · SPAD XIII
+**The current public download is v0.7.1.** I’m building v0.8 on the Mac first. The items below are development goals. Availability will depend on the radio, firmware and operating system.
 
-| Feature | Status | What’s involved |
-| --- | --- | --- |
-| Full radio setup | 🟠 In development | Walk through the menus in the same order you see on your UV-50PRO or UV-PRO, including Signaling, Radio Settings, General Settings, Sync, Status and Pairing. |
-| Radio backup and restore | 🟠 In development | Save all channel banks and menu settings to one file. Preview what will change, keep a copy of your current setup and verify the restore by reading the radio back. |
-| iPhone audio and push-to-talk | 🔍 Investigating | I’m comparing direct Bluetooth with a Mac relay over home Wi-Fi. I’d test receive audio first, without opening a public port. |
+### v0.8 · SPAD XIII · Private Mac preview
 
-**🔍 Investigating · 🟡 Planned · 🟠 In development · 🟢 Completed**
+| Area | What I’m working on |
+| --- | --- |
+| Radio setup | Follow the UV-50PRO and UV-PRO menus for Signaling, Radio Settings, General Settings, Sync, Status and Pairing. Flag settings that still require the radio. |
+| Backup and restore | Start with all six offline banks and captures of banks read from the radio. The goal is a full configuration restore with a change preview, a recovery copy and readback verification. |
+| APRS and packet radio | Plot received stations, read messages and prepare replies. Test packet reception before enabling over-the-air messaging. |
+| Satellite tracking | Predict local passes and show pointing angles and Doppler corrections. Check frequency control on hardware before adding automatic tuning. |
+| Station operations | Replay 30, 60 or 120 seconds of received audio, log RX and TX activity, flag priority channels and try on-device transcription. |
+| More radios and devices | Test additional radios and bring verified features to Windows, iPhone and iPad. Mobile audio and push-to-talk are still under investigation, starting with receive-only tests. |
 
-My goal is simple. You should be able to try a new setup and get back to the one that worked. I'll check what each radio lets the app read and write over Bluetooth and flag anything you still need to set on the radio.
+### v0.9 · In development
 
-### Support for more radios · 🟡 Planned
+I’ll bring forward any unfinished v0.8 work. The next priorities are connected AX.25 packet sessions, a bulletin board (BBS), Winlink email and call sign recognition. I’ll move features into v0.8 updates when they’re ready.
 
-I’ll test each model for live controls, two-way Bluetooth audio and reliable push-to-talk before listing it as supported. I haven’t picked a release for this yet.
+The dispatch plan includes multiple radios, secure remote operation and shared operator consoles with one operator controlling transmit at a time. Basic, Advanced and Dispatch views will keep everyday controls easy to reach. Android and Linux are expansion targets.
 
-Features and timing may change as testing progresses. [Tell me which menu item matters most to you](https://github.com/tonyvining/UV-Console/issues). Include your radio model and firmware version. Please keep personal channel files private.
+### v1.0 · Future planning
+
+Test each supported radio and operating system, resolve reliability issues, tune performance and finish the guides and signed installers. I’ll list a radio as supported once I’ve verified control, two-way audio and PTT on the hardware.
+
+[Tell me what you’d like to test](https://github.com/tonyvining/UV-Console/issues). Include your radio model and firmware version. Please keep personal channel files private.
 
 ## What’s new in 0.7.1
 
