@@ -1,8 +1,8 @@
-# UV Console · BTECH UV-50PRO
+# UV Console · BTECH UV-50PRO and UV-PRO
 
-## 🟧 Wright Flyer · v0.6.1 beta
+## 🟧 Curtiss JN-4 Jenny · v0.7 beta
 
-### [Download for Mac](https://github.com/tonyvining/UV-Console/releases/download/v0.6.1/UV-Console-0.6.1-Mac-Standard.zip) · [Download for Windows](https://github.com/tonyvining/UV-Console/releases/download/v0.6.1/UV-Console-0.6.1-Windows-Standard.zip) · [Quick User Guide (PDF)](https://github.com/tonyvining/UV-Console/releases/download/v0.6.1/UV-Console-0.6.1-Quick-User-Guide.pdf)
+### [Download for Mac](https://github.com/tonyvining/UV-Console/releases/download/v0.7/UV-Console-0.7-Mac-Standard.zip) · [Download for Windows](https://github.com/tonyvining/UV-Console/releases/download/v0.7/UV-Console-0.7-Windows-Standard.zip) · [Quick User Guide (PDF)](https://github.com/tonyvining/UV-Console/releases/download/v0.7/UV-Console-0.7-Quick-User-Guide.pdf)
 
 **Use the links above to install UV Console.** GitHub’s green Code button downloads the README. The apps are packaged separately under [Releases](https://github.com/tonyvining/UV-Console/releases).
 
@@ -10,6 +10,14 @@
 | --- | --- | --- |
 | Mac | Apple silicon, macOS 14 or later | Extract the ZIP and open **UV Console.app**. Use Classic for Mac audio or BLE for control only. |
 | Windows | Windows 10 or 11, .NET Framework 4.8, Bluetooth Classic | Extract all four files into one folder and open **UV Console.exe**. Pair the radio in Windows first. |
+
+## What’s new in 0.7
+
+- The UV-PRO handheld joins the UV-50PRO mobile. Radio Settings reads back changes to volume, squelch, receiver and scan.
+- CW and Voice ID on A include a half-second lead-in.
+- The Mac app adds first-run microphone setup and WAV and MP3 playback with a 25-minute maximum. The radio or repeater may stop TX sooner.
+
+[Full change log and checksums](https://github.com/tonyvining/UV-Console/releases/tag/v0.7)
 
 ## AI disclosure and warranty disclaimer
 
@@ -25,7 +33,7 @@ Back up your radio settings before making changes. Verify the frequency, power a
 
 Both Standard editions start offline with empty banks and push-to-talk locked. Connect your radio, check the bank and frequency against its display, then test receive. Choose your transmit microphone before enabling TX.
 
-These are test builds. The Mac app is locally signed without Apple notarization. The Windows app is unsigned. Your system may block them. Keep your security settings enabled. See the [release notes and SHA-256 checksums](https://github.com/tonyvining/UV-Console/releases/tag/v0.6.1).
+These are test builds. The Mac app is locally signed without Apple notarization. The Windows app is unsigned. Your system may block them. Keep your security settings enabled. See the [release notes and SHA-256 checksums](https://github.com/tonyvining/UV-Console/releases/tag/v0.7).
 
 [Report a problem](https://github.com/tonyvining/UV-Console/issues) with the app version, operating system, radio firmware, connection type and steps to reproduce it. Please omit personal information and channel files.
 
