@@ -18,12 +18,16 @@
 
 | Feature | Status | What you'll be able to do |
 | --- | --- | --- |
-| Full radio setup | 🟡 Planned | Walk through the menus in the same order you see on your UV-50PRO or UV-PRO, including Signaling, Radio Settings, General Settings, Sync, Status and Pairing. |
-| Radio backup and restore | 🟡 Planned | Save all channel banks and menu settings to one file. Preview what will change, keep a copy of your current setup and verify the restore by reading the radio back. |
+| Full radio setup | 🟠 In development | Walk through the menus in the same order you see on your UV-50PRO or UV-PRO, including Signaling, Radio Settings, General Settings, Sync, Status and Pairing. |
+| Radio backup and restore | 🟠 In development | Save all channel banks and menu settings to one file. Preview what will change, keep a copy of your current setup and verify the restore by reading the radio back. |
 
 **🟡 Planned · 🟠 In development · 🟢 Completed**
 
 My goal is simple. You should be able to try a new setup and get back to the one that worked. I'll check what each radio lets the app read and write over Bluetooth and flag anything you still need to set on the radio.
+
+### Support for more radios · 🟡 Planned
+
+I’ll test each model for live controls, two-way Bluetooth audio and reliable push-to-talk before listing it as supported. I haven’t picked a release for this yet.
 
 Features and timing may change as testing progresses. [Tell me which menu item matters most to you](https://github.com/tonyvining/UV-Console/issues). Include your radio model and firmware version. Please keep personal channel files private.
 
